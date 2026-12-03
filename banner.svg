@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" role="img" aria-label="afarhandanu">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0077b6"/>
+      <stop offset="1" stop-color="#00b4d8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 0h1200v170c-150 50-300 60-450 30S450 140 300 170 100 215 0 190z"/>
+  <text x="600" y="95" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="60" font-weight="700" fill="#ffffff">afarhandanu</text>
+  <text x="600" y="135" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#e6f7fb">Android kernels · root · CI builds</text>
+</svg>

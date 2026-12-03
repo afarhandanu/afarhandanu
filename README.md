@@ -24,7 +24,7 @@ I like finding the real cause of a problem, changing only what needs changing, a
 
 ## 🚀 What I'm Currently Doing
 
-- ⚡ Building [**ZephyrKernel**](https://github.com/afarhandanu/ZephyrKernel-test), a custom Android GKI 6.1 kernel for POCO X7 (`malachite`)
+- ⚡ Building [**ZephyrKernel**](https://github.com/afarhandanu/ZephyrKernel-test), a custom Android GKI 6.1 kernel, tested on POCO X7 (`malachite`)
 - 🛡️ Maintaining [**ZephyrSU**](https://github.com/afarhandanu/ZephyrSU), a kernel-based root manager for Android
 - 🔧 Automating kernel builds for Xiaomi MSM8937 with [**aero-kernel**](https://github.com/afarhandanu/aero-kernel)
 - 📱 Making small Android apps and modules
